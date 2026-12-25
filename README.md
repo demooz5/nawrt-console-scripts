@@ -1,1 +1,0 @@
-# nawrt-console-scripts
